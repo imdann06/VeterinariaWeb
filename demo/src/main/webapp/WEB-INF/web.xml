@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0"
+         metadata-complete="true">
+
+    <display-name>Veterinaria</display-name>
+
+    <!-- Servlet Mascota -->
+    <servlet>
+        <servlet-name>MascotaServlet</servlet-name>
+        <servlet-class>Controller.MascotaServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>MascotaServlet</servlet-name>
+        <url-pattern>/MascotaServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Cliente -->
+    <servlet>
+        <servlet-name>ClienteServlet</servlet-name>
+        <servlet-class>Controller.ClienteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ClienteServlet</servlet-name>
+        <url-pattern>/ClienteServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Servlet Transaccion -->
+    <servlet>
+        <servlet-name>TransaccionServlet</servlet-name>
+        <servlet-class>Controller.TransaccionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>TransaccionServlet</servlet-name>
+        <url-pattern>/TransaccionServlet</url-pattern>
+    </servlet-mapping>
+    <!-- Servlet de Consulta de Clientes -->
+    <servlet>
+        <servlet-name>ConsultaClienteServlet</servlet-name>
+        <servlet-class>Controller.ConsultaClienteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ConsultaClienteServlet</servlet-name>
+        <url-pattern>/ConsultaClienteServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- página de bienvenida -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+        <!-- o jsp/listarMascotas.jsp si aún no usas el índice con menú -->
+    </welcome-file-list>
+
+</web-app>
+

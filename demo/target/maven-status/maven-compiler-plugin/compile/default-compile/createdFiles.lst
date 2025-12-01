@@ -1,0 +1,15 @@
+Dao\MascotaDAO.class
+Implement\MascotaDAOFile.class
+db\DatabaseConnection.class
+Controller\TransaccionServlet.class
+Model\Cliente.class
+pruebas\TestConexion.class
+Controller\MascotaServlet.class
+Dao\ClienteDAO.class
+Dao\TransaccionDAO.class
+Implement\ClienteDAOFile.class
+Implement\TransaccionDAOFile.class
+Controller\ConsultaClienteServlet.class
+Model\MascotaDTO.class
+Model\Transaccion.class
+Controller\ClienteServlet.class
